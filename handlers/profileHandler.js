@@ -1,6 +1,6 @@
 const { Markup } = require('telegraf');
 const User = require('../models/User');
-const { isValidBSCAddress } = require('../utils/bnb');
+const { isValidBSCAddress } = require('../utils/base');
 const { formatWithUSD } = require('../utils/helpers');
 
 async function showProfile(ctx) {
