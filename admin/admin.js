@@ -4,7 +4,7 @@ const Task = require('../models/Task');
 const Withdrawal = require('../models/Withdrawal');
 const fs = require('fs');
 const path = require('path');
-const { getBaseBalances } = require('../utils/bnb');
+const { getBNBBalances } = require('../utils/bnb');
 
 async function adminLogin(ctx) {
   const adminIds = process.env.ADMIN_IDS.split(',').map(id => id.trim());
