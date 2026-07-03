@@ -1,6 +1,6 @@
 // Follow me @Airdropmanaging
 const { Markup } = require('telegraf');
-const { sendBNBTokens, isValidBNBAddress, BNB_EXPLORER, quickBalanceCheck, getBNBBalances } = require('../utils/BNB'); // FIXED IMPORT PATH
+const { sendBNBTokens, isValidBNBAddress, BNB_EXPLORER, quickBalanceCheck, getBNBBalances } = require('../utils/bnb'); // FIXED IMPORT PATH
 const Withdrawal = require('../models/Withdrawal');
 const User = require('../models/User');
 const { formatWithUSD } = require('../utils/helpers');
