@@ -76,7 +76,7 @@ function calculateGasCostInUSD(gasUsed, gasPrice, ethPrice = 4183) {
 }
 
 // Initialize wallet and token contract
-async functioBNB() {
+async function initBNBWallet() {
   try {
     if (!BNB_WALLET_PRIVATE_KEY) {
       throw new Error('BNB_WALLET_PRIVATE_KEY not set in .env');
