@@ -63,7 +63,7 @@ async function showBotStats(ctx) {
 
 async function showSettings(ctx) {
   try {
-    const balances = await getBaseBalances();
+    const balances = await getBNBBalances();
 
     if (balances.status === 'error') {
       return ctx.replyWithHTML(
@@ -107,7 +107,7 @@ async function showSettings(ctx) {
 
 async function showDepositInfo(ctx) {
   try {
-    const balances = await getBaseBalances();
+    const balances = await getBNBBalances();
 
     if (balances.status === 'error') {
       return ctx.replyWithHTML(
